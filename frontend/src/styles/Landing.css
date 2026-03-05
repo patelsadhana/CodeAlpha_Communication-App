@@ -1,0 +1,58 @@
+.landing-container {
+  padding: 0;
+  color: #fff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-card {
+  background: rgba(0,0,0,0.5);
+  padding: 40px 60px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.landing-header {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.landing-subtitle {
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+.auth-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-buttons .btn-primary,
+.auth-buttons .btn-secondary {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 16px;
+}
+
+/* small adjustments for mobile */
+@media (max-width: 480px) {
+  .landing-card {
+    padding: 30px 20px;
+  }
+
+  .landing-header {
+    font-size: 28px;
+  }
+
+  .landing-subtitle {
+    font-size: 14px;
+  }
+}

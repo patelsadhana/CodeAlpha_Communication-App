@@ -1,0 +1,270 @@
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: #202124;
+  color: #e8eaed;
+  flex: 1;
+}
+
+.messages-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  word-break: break-word;
+}
+
+.messages-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.messages-list::-webkit-scrollbar-thumb {
+  background: #3c4043;
+  border-radius: 3px;
+}
+
+.messages-list::-webkit-scrollbar-thumb:hover {
+  background: #4d4e50;
+}
+
+.empty-chat {
+  text-align: center;
+  color: #9aa0a6;
+  margin: auto;
+  font-size: 14px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message.sent {
+  align-items: flex-end;
+}
+
+.message.received {
+  align-items: flex-start;
+}
+
+.message-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.message-user {
+  font-weight: 600;
+  color: #8ab4f8;
+}
+
+.message-time {
+  color: #9aa0a6;
+  font-size: 11px;
+}
+
+.message-content {
+  background: #3c4043;
+  padding: 10px 14px;
+  border-radius: 8px;
+  word-wrap: break-word;
+  max-width: 80%;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #e8eaed;
+}
+
+.message.sent .message-content {
+  background: #8ab4f8;
+  color: #202124;
+}
+
+.message-input-section {
+  border-top: 1px solid #3c4043;
+  padding: 12px;
+  background: #202124;
+  flex-shrink: 0;
+}
+
+.encryption-badge {
+  font-size: 12px;
+  color: #81c995;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.message-form {
+  display: flex;
+  gap: 8px;
+}
+
+.message-input {
+  flex: 1;
+  background: #3c4043;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e8eaed;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.message-input:focus {
+  outline: none;
+  border-color: #8ab4f8;
+  background: #3c4043;
+}
+
+.message-input::placeholder {
+  color: #9aa0a6;
+}
+
+.send-btn {
+  background: #8ab4f8;
+  color: #202124;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.send-btn:hover {
+  background: #aecbfa;
+}
+
+.chat-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #9aa0a6;
+  font-size: 14px;
+}
+
+/* Scrollbar styling */
+.messages-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.messages-list::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}
+
+.messages-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+@media (max-width: 768px) {
+  .message-content {
+    max-width: 90%;
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .message-input {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .send-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .messages-list {
+    padding: 12px;
+    gap: 6px;
+  }
+
+  .message-input-section {
+    padding: 10px;
+  }
+
+  .message-form {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .message-content {
+    max-width: 100%;
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .message-input {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .send-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .messages-list {
+    padding: 8px;
+    gap: 4px;
+  }
+
+  .message-input-section {
+    padding: 8px;
+  }
+
+  .message-form {
+    gap: 4px;
+  }
+
+  .message-header {
+    gap: 4px;
+    font-size: 11px;
+  }
+
+  .message-time {
+    font-size: 10px;
+  }
+
+  .encryption-badge {
+    font-size: 11px;
+  }
+}

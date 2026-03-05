@@ -1,0 +1,155 @@
+.whiteboard-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: #202124;
+  flex: 1;
+}
+
+.whiteboard-toolbar {
+  background: #2d2e31;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #3c4043;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.toolbar-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.whiteboard-toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e8eaed;
+  font-size: 14px;
+  margin: 0;
+}
+
+.whiteboard-toolbar input[type='color'] {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.whiteboard-toolbar input[type='range'] {
+  width: 100px;
+  margin: 0 8px;
+  cursor: pointer;
+}
+
+.whiteboard-toolbar span {
+  color: #9aa0a6;
+  font-size: 12px;
+  min-width: 30px;
+}
+
+.btn-icon {
+  background: #8ab4f8;
+  color: #202124;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-icon:hover {
+  background: #aecbfa;
+  transform: translateY(-2px);
+}
+
+.whiteboard-canvas {
+  flex: 1;
+  background: #ffffff;
+  cursor: crosshair;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .whiteboard-toolbar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .toolbar-section {
+    gap: 8px;
+  }
+
+  .whiteboard-toolbar label {
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .whiteboard-toolbar input[type='color'] {
+    width: 32px;
+    height: 32px;
+  }
+
+  .whiteboard-toolbar input[type='range'] {
+    width: 80px;
+  }
+
+  .btn-icon {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .whiteboard-toolbar {
+    flex-direction: row;
+    gap: 6px;
+    padding: 8px;
+  }
+
+  .toolbar-section {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .whiteboard-toolbar label {
+    font-size: 11px;
+    gap: 2px;
+    flex: 1;
+    min-width: auto;
+  }
+
+  .whiteboard-toolbar input[type='color'] {
+    width: 28px;
+    height: 28px;
+  }
+
+  .whiteboard-toolbar input[type='range'] {
+    width: 60px;
+    margin: 0 4px;
+  }
+
+  .whiteboard-toolbar span {
+    font-size: 10px;
+    min-width: 20px;
+  }
+
+  .btn-icon {
+    padding: 4px 8px;
+    font-size: 11px;
+    gap: 4px;
+  }
+}

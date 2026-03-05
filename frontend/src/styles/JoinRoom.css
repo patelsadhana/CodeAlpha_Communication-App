@@ -1,0 +1,161 @@
+.joinroom-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.joinroom-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 420px;
+  animation: slideUp 0.3s ease;
+}
+
+.joinroom-card h2 {
+  color: #667eea;
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+.joinroom-card .error-message {
+  color: #c0392b;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.joinroom-card .form-group {
+  margin-bottom: 20px;
+}
+
+.joinroom-card .form-group label {
+  display: block;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.joinroom-card .form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.joinroom-card .form-group input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.joinroom-card button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.joinroom-card button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+.joinroom-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .joinroom-container {
+    padding: 16px;
+  }
+
+  .joinroom-card {
+    padding: 32px 24px;
+  }
+
+  .joinroom-card h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .joinroom-card .form-group input {
+    padding: 11px;
+    font-size: 16px;
+  }
+
+  .joinroom-card button {
+    padding: 12px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .joinroom-container {
+    padding: 12px;
+  }
+
+  .joinroom-card {
+    padding: 24px 16px;
+    border-radius: 8px;
+  }
+
+  .joinroom-card h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .joinroom-card .error-message {
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+
+  .joinroom-card .form-group {
+    margin-bottom: 16px;
+  }
+
+  .joinroom-card .form-group label {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .joinroom-card .form-group input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+  }
+
+  .joinroom-card button {
+    padding: 11px;
+    font-size: 14px;
+    margin-top: 6px;
+  }
+}
